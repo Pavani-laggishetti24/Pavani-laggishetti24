@@ -93,3 +93,7 @@ Feel free to explore my repositories and connect with me!
 "Every expert was once a beginner. Keep learning, keep building, and never stop growing!"
 
 💙 Code | Learn | Create | Innovate
+
+💫 Developer Mindset
+"Dream it. Code it. Build it. Make it happen."
+⭐ Thanks for visiting my profile!
